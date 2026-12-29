@@ -1,0 +1,10 @@
+# Additional packages for the existing .rtv Python 3.11 environment only.
+# python -m pip --python .rtv/Scripts/python.exe install --no-deps --target .rtv/photo-libs -r showroom/photo-requirements.txt
+huggingface_hub==0.36.0
+safetensors==0.8.0
+onnxruntime-gpu==1.20.2
+fashn-human-parser==0.1.1
+flatbuffers==26.12.11
+transformers==4.49.0
+tokenizers==0.21.4
+regex==2026.12.19

@@ -1,0 +1,212 @@
+{
+  "RTV-main/SMPL/model.pkl": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/SMPL/model.pkl",
+    37568105,
+    "d8da45020d26175925f22445ebd10377209d827e054f5945f5923891c3239a90"
+  ],
+  "RTV-main/assets/color_pattern/board_300x300.png": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/color_pattern/board_300x300.png",
+    76093,
+    "f18bec624cb5aae6f000abc7746760fd2cf86efef6be66fe12e4dd09f6af9239"
+  ],
+  "RTV-main/assets/garment_images/jin_17_white_bg.jpg": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/garment_images/jin_17_white_bg.jpg",
+    62710,
+    "e3224efa03779bc6f915d17fe568c50d257a15b1a62cd4e69cfb8df9b17693c7"
+  ],
+  "RTV-main/assets/garment_images/jin_18_white_bg.jpg": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/garment_images/jin_18_white_bg.jpg",
+    67369,
+    "5656f5fcdd81617380279dbb308d6527e563bccffffdf0d3249a7500268d8835"
+  ],
+  "RTV-main/assets/garment_images/jin_22_white_bg.jpg": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/garment_images/jin_22_white_bg.jpg",
+    58774,
+    "04e8d37f0f0a6b0ab82cfb48b8fc03a30b4ca15766e87eeeeeac25a12fe1a855"
+  ],
+  "RTV-main/assets/garment_images/lab_03_white_bg.jpg": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/garment_images/lab_03_white_bg.jpg",
+    43335,
+    "65df725201ca06d3f67819f8e71b459f6409eb485f247b835cdcb3baeff4f6de"
+  ],
+  "RTV-main/assets/garment_images/lab_04_white_bg.jpg": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/garment_images/lab_04_white_bg.jpg",
+    46025,
+    "19a0f9707fd1995782c35d8991fd2bedfb6e65e7ba6a601d1859bf7b5185ba86"
+  ],
+  "RTV-main/assets/garment_images/lab_07_white_bg.jpg": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/garment_images/lab_07_white_bg.jpg",
+    44855,
+    "96058e0eddfd07b5a23f1345d93bc96cd6785449b9d6bb581ae294b052c20864"
+  ],
+  "RTV-main/assets/none.png": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/none.png",
+    19762,
+    "48a517ff86188eca3d79f694d3214f7b0b6a82cffc596eb24b0cc5b4939aab2c"
+  ],
+  "RTV-main/assets/output.gif": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/output.gif",
+    9103851,
+    "eb9b4277b87c08fc2030273c6b9eff91cb46f5fd91e4c1065ecd017f4b491846"
+  ],
+  "RTV-main/assets/smpl/amputated_smpl_m_zero.obj": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/amputated_smpl_m_zero.obj",
+    113832,
+    "22b47488bdc10e68da29fcaa6ccd6b683044bce5912ee39975dcaf0f7705d1ad"
+  ],
+  "RTV-main/assets/smpl/amputated_smpl_m_zero_uv.obj": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/amputated_smpl_m_zero_uv.obj",
+    206053,
+    "215c5994a530578eafb056e58bfcafe9266e6a4b82f52191d44f2fb5a0cdf281"
+  ],
+  "RTV-main/assets/smpl/amputated_smpl_m_zero_uv.png": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/amputated_smpl_m_zero_uv.png",
+    625038,
+    "0e86605aee356e411348d3210bde8f607af07db7713fbc867b47382be76d37a6"
+  ],
+  "RTV-main/assets/smpl/full_body.npz": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/full_body.npz",
+    11604,
+    "0b66df2da37d92da77c8db13cd383db447b9e34de480d183ab159c0cdb48c56a"
+  ],
+  "RTV-main/assets/smpl/long_sleeve.npz": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/long_sleeve.npz",
+    8474,
+    "a0c5c5fc756821c53a9e9371d22536ffecd7eea7b1d9593506bd56a8fc762ec3"
+  ],
+  "RTV-main/assets/smpl/smpl_female_upperbody.obj": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/smpl_female_upperbody.obj",
+    276452,
+    "bffee58e666e7bd38755ae43c9d2ebf90aeedf2f03fac756cf751524ef92c4df"
+  ],
+  "RTV-main/assets/smpl/smpl_m_A_zero.obj": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/smpl_m_A_zero.obj",
+    438559,
+    "b9c9f778ae03d7e54a94aa6470576c8f56434417db4571bcfcc487838014398b"
+  ],
+  "RTV-main/assets/smpl/smpl_m_zero.obj": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/smpl_m_zero.obj",
+    436703,
+    "9b7d7c8e782c3ea899a674e81ae46f74b2ac4fb60424e49866bff9098283b95d"
+  ],
+  "RTV-main/assets/smpl/unwrap_sparse.npz": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/unwrap_sparse.npz",
+    6665,
+    "7d880b170d8c7de87a6bfaa7dc1ef3409bae8318baab3156a39e620d4299b447"
+  ],
+  "RTV-main/assets/smpl/vm_full_body.obj": [
+    "https://raw.githubusercontent.com/ZaiqiangWu/RTV/dd165d5f55508ec98a9d6c5d105b8415f95802ec/assets/smpl/vm_full_body.obj",
+    403031,
+    "f8ddf9868e9d102a3061165f0f91b1e275d8c9f6840fc7f0de31a489bcd10114"
+  ],
+  "RTV-main/models/.romp/BEV.pth": [
+    "https://github.com/ZaiqiangWu/ROMP/releases/download/V2.0/BEV.pth",
+    144441675,
+    "5503a56aa466eceb945081089fbadc207d4fce56e5c18ea242713289215e250f"
+  ],
+  "RTV-main/models/.romp/ROMP.pkl": [
+    "https://github.com/ZaiqiangWu/ROMP/releases/download/V2.0/ROMP.pkl",
+    117035932,
+    "008abe3d814e2b0e234b8d4481b7a716195a119e332e8d5e70fe742fa19f5731"
+  ],
+  "RTV-main/models/.romp/smil_packed_info.pth": [
+    "https://github.com/ZaiqiangWu/ROMP/releases/download/V2.0/smil_packed_info.pth",
+    20232071,
+    "de817140dcf787d27c28beb470bb0c3c69fef4526afabd1b2c4e253b6b9f301b"
+  ],
+  "RTV-main/models/.romp/smpla_packed_info.pth": [
+    "https://github.com/ZaiqiangWu/ROMP/releases/download/V2.0/smpla_packed_info.pth",
+    21141764,
+    "ba5d3d7cd45a4e7fdfc465e41ecaf268fe8c58e942cd3475d456b96194ebdcb6"
+  ],
+  "RTV-main/models/.romp/smpl_packed_info.pth": [
+    "https://github.com/ZaiqiangWu/ROMP/releases/download/V2.0/smpl_packed_info.pth",
+    20232071,
+    "c25ba7dd204a83378431e484f19bba31c1bc8c4c84c25c1386e05b32437f9c90"
+  ],
+  "RTV-main/models/model_final_162be9.pkl": [
+    "https://dl.fbaipublicfiles.com/densepose/densepose_rcnn_R_50_FPN_s1x/165712039/model_final_162be9.pkl",
+    255757821,
+    "b8a7382001b16e453bad95ca9dbc68ae8f2b839b304cf90eaf5c27fbdb4dae91"
+  ],
+  "RTV-main/rtv_ckpts/jin_17_vmsdp2ta/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/jin_17_vmsdp2ta/latest_net_G.pth",
+    729844831,
+    "38daed4841b444c37c06cd2194dd94ab31cdf3183da476d9009366cf27587df1"
+  ],
+  "RTV-main/rtv_ckpts/jin_18_vmsdp2ta/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/jin_18_vmsdp2ta/latest_net_G.pth",
+    729845274,
+    "8dbee204614aa232cfe481ad3e59de09c0ba6a7e95bb408229fe20f777794440"
+  ],
+  "RTV-main/rtv_ckpts/jin_22_vmsdp2ta/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/jin_22_vmsdp2ta/latest_net_G.pth",
+    729845274,
+    "3cf15749ac39229715a759dcf36a1139b791d383d670cf9081c2b58813dca5b1"
+  ],
+  "RTV-main/rtv_ckpts/lab_03_vmsdp2ta/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/lab_03_vmsdp2ta/latest_net_G.pth",
+    729845274,
+    "58c4e060e44d0a0042798866442d31419d9ef3df37c8aeece6b52c2bb92ff629"
+  ],
+  "RTV-main/rtv_ckpts/lab_04_vmsdp2ta/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/lab_04_vmsdp2ta/latest_net_G.pth",
+    729845274,
+    "aef8a62a7207620d80d640256d3c150ee37ffdfaa7d5ca7d1abf9a95a0bc89b9"
+  ],
+  "RTV-main/rtv_ckpts/lab_07_vmsdp2ta/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/lab_07_vmsdp2ta/latest_net_G.pth",
+    729845274,
+    "423faed2378bb6fe123f5b29fd94807128c3803cede2bc115e4a44fc2fc07c52"
+  ],
+  "training-data/pretrained/coat_seq_vmssdp2ta_576/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/coat_seq_vmssdp2ta_576/latest_net_G.pth",
+    739288418,
+    "b21b9d3027dd2dca589dc2546669b7b2b5c24ee0f737a5275f9b55063efb6a73"
+  ],
+  "training-data/pretrained/dress_seq_vmssdp2ta_576/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/loose_ckpts/resolve/main/dress_seq_vmssdp2ta_576/latest_net_G.pth",
+    739288418,
+    "3a7efe2786ef44a7b9794b955ff8207daf56c3c64b757b780c7624b722eb2593"
+  ],
+  "training-data/pretrained/han_seq_vmssdp2ta_576/latest_net_G.pth": [
+    "https://huggingface.co/wuzaiqiang/rtv_ckpts/resolve/main/han_seq_vmssdp2ta_576/latest_net_G.pth",
+    739288418,
+    "9aea1a83344c118bda80ca52a14dbe65007679d66d6ddacef11a6980b878a78e"
+  ],
+  ".rtv/weights/model.safetensors": [
+    "https://huggingface.co/fashn-ai/fashn-vton-1.5/resolve/main/model.safetensors",
+    1943668048,
+    "d6cd38286885bc29fa487ea9383f80ffeb95862e7747c630d42c5d3c05bdd35a"
+  ],
+  ".rtv/weights/dwpose/yolox_l.onnx": [
+    "https://huggingface.co/fashn-ai/DWPose/resolve/main/yolox_l.onnx",
+    216746733,
+    "7860ae79de6c89a3c1eb72ae9a2756c0ccfbe04b7791bb5880afabd97855a411"
+  ],
+  ".rtv/weights/dwpose/dw-ll_ucoco_384.onnx": [
+    "https://huggingface.co/fashn-ai/DWPose/resolve/main/dw-ll_ucoco_384.onnx",
+    134399116,
+    "724f4ff2439ed61afb86fb8a1951ec39c6220682803b4a8bd4f598cd913b1843"
+  ],
+  ".rtv/weights/parser/config.json": [
+    "https://huggingface.co/fashn-ai/fashn-human-parser/resolve/main/config.json",
+    1654,
+    "87bd5b66419dbfa7c02cfbeb94e292454863b1606c5df29526b19a6c1de70d9f"
+  ],
+  ".rtv/weights/parser/model.safetensors": [
+    "https://huggingface.co/fashn-ai/fashn-human-parser/resolve/main/model.safetensors",
+    256146352,
+    "e43c8c8a9b04f28798f0a4630cf18caa2cdb27a0d454fae43a5716e6f7078244"
+  ],
+  "showroom/static/pose/selfie.tflite": [
+    "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite",
+    16371837,
+    "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0"
+  ],
+  "showroom/static/pose/lite.task": [
+    "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task",
+    5777746,
+    "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+  ]
+}
